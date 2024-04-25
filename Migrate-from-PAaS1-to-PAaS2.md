@@ -7,7 +7,7 @@ Someone that have PAaS1 and want to migrate to PAaS2 they can use this codument 
 
 ## 1. Launch PAaS applications
 
-### How to do in PAaS-V1?
+### How to in PAaS-V1?
 
 You have to implement a broadcast receiver (https://developer.android.com/reference/android/content/BroadcastReceiver) that should listen for a intent from our Payment Application (PA):
 
@@ -34,7 +34,7 @@ class StartupReceiver : BroadcastReceiver() {
 }
 ```
 
-### How to do in PAaS-V2?
+### How to in PAaS-V2?
 
 The PAaS application needs to define below action in the intent-filter for the Activity to be started, this way the Payment application will be able to find the PAaS application package to be started. 
 
